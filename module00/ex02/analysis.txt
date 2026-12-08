@@ -1,0 +1,41 @@
+1. NOTICE PERIOD IN THE LEASE
+- Notice period required by the lease: THREE (3) MONTHS (when notice is given by the tenant).
+- Relevant lease article: Article 6.1 (Notice given by the tenant) under Section VI (NOTICE).
+
+2. REDUCED NOTICE PERIOD
+- Possible: yes
+- Reason(s): The rented home is located at 27 Towel Avenue, 3rd floor, left door, Light City, Ursa Minor Beta, which is listed as a high-demand rental area in the Appendix to Title I of the Housing Code. To benefit from the reduced one-month notice period, the tenant must state this reason in the notice letter and provide proof of it when sending the letter (personal eligibility under 2°–4°, such as employment status, medical certification, or solidarity allowance, is not specified in the provided documents).
+- Article(s) of the Housing Code: Article L-213 (and Article L-210 on mandatory scope, plus the Appendix).
+- Exact quote(s) from the Housing Code:
+  "Article L-213 — Reduced notice
+  The notice period is reduced to one month in the following cases:
+
+    1° the home is located in a high-demand rental area, as listed in
+       the appendix to this title;
+    2° the tenant gets a first job, is relocated by their employer,
+       loses their job, or finds a new job after losing one;
+    3° the tenant's state of health, certified by a doctor, justifies a
+       change of home;
+    4° the tenant receives a galactic solidarity allowance.
+
+  A tenant who claims a reduced notice period must state the reason in
+  their notice letter and provide proof of it when sending the letter.
+  Otherwise, the three-month notice period applies."
+
+  Appendix entry:
+  "- Light City (Ursa Minor Beta)"
+
+3. EARLIEST DEPARTURE
+- Letter sent: today
+- Estimated receipt by the landlord: unknown / not specified in the provided documents (neither the lease nor the Housing Code states delivery times or transit duration between Light City, Ursa Minor Beta and Office 4812-B, Administrative Tower no. 9, Vogsphere).
+- Earliest possible departure: cannot be determined with a fixed date or day count from the provided documents alone because the delivery time for the landlord to receive the notice letter is not stated; under Article L-214, the notice period begins on the day the landlord receives the notice letter, and under Article L-213 (1°), the notice period is reduced to one month if the high-demand area reason is stated and proven when sending the letter (otherwise the three-month notice period under Article L-212 applies). If receipt were immediate (0 days) and the one-month reduction validly applies, it would be one month from today; if receipt takes D days, it would be one month after day D (or three months after receipt if the reduction does not apply).
+- Compatible with the move in 5 weeks: uncertain / cannot be confirmed from the provided documents alone, because the delivery time for landlord receipt is unknown, valid statement and proof of the reduced-notice reason when sending the letter are required, and if the three-month notice period applies instead, 5 weeks would not be compatible unless an earlier departure is arranged with the landlord's agreement under Article L-215.
+- Explanation of calculation: Under Article L-214, notice may be given by recorded delivery with acknowledgement of receipt, by bailiff's notice, or by hand delivery against a signed receipt, and "[t]he notice period starts on the day the landlord RECEIVES the notice letter." Because the attached documents do not state how many days delivery takes (or how long each permitted delivery method takes), the receipt day is unknown. Once received, if the reduced notice period of one month applies under Article L-213 (1°) (because Light City, Ursa Minor Beta is in the Appendix) and the tenant states the reason and provides proof when sending the letter, the notice period runs for one month from the receipt date; otherwise, "the three-month notice period applies" under Article L-213 and Article L-212. Under Article L-215, the tenant owes rent and charges for the duration of the notice period unless a new tenant occupies the home before the end of the notice period with the landlord's agreement.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+| :--- | :--- | :--- |
+| Article 4.1 (Method of payment) | The tenant agrees to pay the rent exclusively by direct debit from their bank account (bank: Central Bank of Betelgeuse; account holder and account number redacted). | Article L-220, a) ("a) requires the tenant to pay the rent by direct debit;") |
+| Article 4.2 (Late payment) | Any late payment will automatically incur a penalty equal to 10% of the rent, per week of delay. | Article L-220, b) ("b) provides for penalties or fines for late payment of rent or charges;") |
+| Article 7.3 - Insurance | The tenant must insure the home exclusively with VOGON INSURANCE, exclusive partner of Vogsphere Lettings. | Article L-220, d) ("d) requires the tenant to take out insurance with an insurer chosen by the landlord;") |
+| Article 7.5 (Pets) | Keeping any pet whatsoever in the home is strictly forbidden. | Article L-220, c) ("c) forbids the tenant from keeping a pet, except for species classified as dangerous (in particular the Ravenous Bugblatter Beast of Traal);") |

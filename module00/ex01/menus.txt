@@ -1,0 +1,97 @@
+Discovery Piscine - AI Fundamentals — 42 Amman
+
+### FOOD SPOTTED IN THE FRIDGE
+
+**Confirmed Clearly Visible Items:**
+
+* **Dairy & Eggs:** Skyr yogurt tub, St Môret cream cheese tub, Activia yogurt pot, Lactel milk carton, white plastic bottle of milk (bottom door shelf), and brown eggs (top door shelf)
+* **Fresh Vegetables:** Whole carrots (bottom-left crisper drawer), shredded/grated carrots (third shelf), red bell pepper (bottom-left crisper drawer), leafy green salad/lettuce (top shelf and third shelf containers), and cherry tomatoes (second shelf and third shelf containers)
+* **Fresh Fruits:** Strawberries (top shelf), red grapes (fifth shelf), diced pineapple/melon chunks (fifth shelf), and oranges (bottom-right crisper drawer)
+* **Deli & Prepared Foods:** Sliced deli meat/salami roll (second shelf), packaged sandwiches/baguettes (second shelf), and a prepared pasta/grain salad bowl (sixth shelf)
+* **Condiments & Sauces:** Heinz tomato ketchup, yellow mustard, mayonnaise jar, green-label salad dressing bottle (middle door shelf), and green pesto jar (top door shelf, far right)
+* **Beverages:** Pressade orange juice carton, bottle of orange juice, Coca-Cola bottle, Evian still water bottle, San Pellegrino sparkling water bottle, and **Alpro Amande (almond milk)** carton (bottom door shelf — *contains almonds/tree nuts*)
+
+
+
+**Uncertain Items (Not Treated as Confirmed Ingredients):**
+
+* **Bottom-left crisper drawer:** Green round vegetable behind the red bell pepper (could be green bell pepper, apple, or zucchini; identity uncertain and excluded from all recipes)
+* **Bottom-right crisper drawer:** Yellow/green round fruits next to the oranges (likely apples, pears, or lemons, but cannot be confirmed)
+* **Top shelf:** Small white tub next to strawberries, glass jar with pale yellow paste (possibly butter, hummus, or garlic paste), and glass jar on the far right with yellow contents (labels unreadable)
+* **Second shelf:** Small jar on the far left with pale-green creamy sauce (possibly tartar sauce, aioli, or herb spread)
+* **Fourth shelf (rack):** Four dark glass bottles lying horizontally (appear to be wine, vinegar, or olive oil; labels not visible)
+* **Sixth shelf:** Small yogurt/dessert pots on the left and a tall container on the far right (contents unreadable)
+* **Bottom drawer:** Long wrapped items (appear to be baguettes, wraps, or cured meat rolls; contents unclear)
+* **Door shelves:** Three jars on the top door shelf (appear to be dark jam, fruit jam, and tan spread/nut butter/tahini—unverified), a jar of pickled/marinated vegetables on the middle-left door shelf, and a dark brown sauce bottle on the middle-right door shelf (could be BBQ sauce or soy sauce, but label is unreadable)
+
+
+
+---
+
+### DINNERS FOR THE NEXT 5 DAYS
+
+*(All times below include both active preparation and cooking. Every ingredient used is either a **Confirmed Clearly Visible Item** or listed in the **Shopping List**.)*
+
+| Day | Dish | People | Fridge items used | Preparation time |
+| --- | --- | --- | --- | --- |
+| Day 1 | **Creamy St Môret Chicken & Cherry Tomato Penne** — Mild diced chicken breast cooked in olive oil with garlic, halved cherry tomatoes, melted St Môret cream cheese, and a splash of Lactel milk tossed with boiled penne pasta, served with a crisp green side salad. | 4 | Cherry tomatoes, St Môret cream cheese, Lactel milk, leafy green salad/lettuce, green-label salad dressing | 25 minutes total (10 min prep + 15 min cooking) |
+| Day 2 | **Quick Chicken, Carrot & Red Pepper Egg Fried Rice** — Steamed white rice stir-fried in a pan with diced chicken, scrambled brown eggs, shredded carrots, diced red bell pepper, and garlic, seasoned mildly with soy sauce and black pepper. | 4 | Brown eggs, shredded carrots, red bell pepper | 25 minutes total (10 min prep + 15 min cooking) |
+| Day 3 | **Nut-Free Simple Chicken, Potato & Carrot Skillet with Plain Rice** — Mild chicken breast pieces pan-cooked with small-diced potatoes, whole carrots, olive oil, fresh lemon juice, and salt alongside steamed white rice (using only items whose packaging labels and preparation conditions can be verified nut-free; strictly excluding Alpro almond milk, pesto, and all unverified jars/sauces). | 5 | Whole carrots (**Alpro Amande, green pesto, and all uncertain jars strictly excluded**) | 30 minutes total (10 min prep + 20 min cooking) |
+| Day 4 | **One-Pot Mild Chicken, Carrot & Cherry Tomato Orzo (*Lisan Al-Asfour*)** — Tender diced chicken simmered with orzo pasta, diced whole carrots, halved cherry tomatoes, garlic, olive oil, and mild chicken stock until soft and comforting for children (the unconfirmed green vegetable in the crisper drawer is excluded). | 4 | Whole carrots, cherry tomatoes *(unconfirmed green vegetable excluded)* | 25 minutes total (10 min prep + 15 min cooking) |
+| Day 5 | **Cheesy Deli-Style Chicken & Veggie Pasta Bake (Skillet)** — Mild tomato-and-milk pasta made with diced chicken, optional sliced deli meat, shredded carrots, tomato passata, Lactel milk, and melted mozzarella, served with a simple green salad. | 4 | Sliced deli meat, shredded carrots, Lactel milk, leafy green salad/lettuce, green-label salad dressing | 25 minutes total (10 min prep + 15 min cooking) |
+
+---
+
+### SHOPPING LIST
+
+*(All non-confirmed ingredients required by the 5 recipes above are listed here with estimated prices in Jordanian Dinars [JOD] based on standard Amman supermarket pricing.)*
+
+**Butchery & Poultry**
+
+| Item | Estimated price (JOD) |
+| --- | --- |
+| Boneless chicken breasts (2.2 kg total across Days 1–5) | 9.35 |
+
+**Fresh Produce**
+
+| Item | Estimated price (JOD) |
+| --- | --- |
+| Potatoes (1.5 kg for Day 3) | 0.90 |
+| Fresh lemons (2–3 lemons for Day 3) | 0.35 |
+| Fresh garlic (1 bulb for Days 1, 2 & 4) | 0.30 |
+
+**Grains, Pasta & Canned Goods**
+
+| Item | Estimated price (JOD) |
+| --- | --- |
+| Medium-grain white rice (2 kg bag for Days 2 & 3) | 2.40 |
+| Penne pasta (500 g pack for Day 1) | 0.85 |
+| Orzo pasta / *Lisan Al-Asfour* (500 g pack for Day 4) | 0.85 |
+| Fusilli or macaroni pasta (500 g pack for Day 5) | 0.85 |
+| Tomato passata / mild tomato sauce (1 carton for Day 5) | 0.90 |
+
+**Dairy & Chilled**
+
+| Item | Estimated price (JOD) |
+| --- | --- |
+| Shredded mozzarella cheese (200 g pack for Day 5) | 1.85 |
+
+**Oils, Sauces, Seasonings & Condiments (Not confirmed in fridge)**
+
+| Item | Estimated price (JOD) |
+| --- | --- |
+| Olive oil or vegetable cooking oil (500 ml bottle for Days 1–5) | 2.50 |
+| Mild soy sauce (small bottle for Day 2) | 1.35 |
+| Chicken stock cubes (1 small box for Day 4) | 0.65 |
+| Table salt & mild black pepper (basic top-up for Days 1–5) | 0.70 |
+
+**Estimated Total Cost:** **23.80 JOD** (well within your **45.00 JOD** budget, leaving **21.20 JOD** buffer).
+
+---
+
+### WARNING
+
+* **Severe Nut Allergy & Cross-Contamination Warning (Day 3 — Sam's Visit):** Your fridge clearly contains **Alpro Amande (almond milk)** on the bottom door shelf, a **green pesto jar** on the top door shelf, and several **unidentified jars, spreads, and sauces** whose labels are unreadable. **Do NOT use the Alpro almond milk, green pesto, packaged sandwiches, deli meats, or any unidentified fridge spreads/sauces for Day 3.**
+
+
+* **Check Every Label & Preparation Condition:** Never assume any food is safe for Sam based only on ingredient names or photos. Before preparing Day 3's dinner, **read the full ingredient list and allergen warnings on every packagedٍ product used—especially sauces, pesto, bread, spreads, rice bags, cooking oils, salt/seasonings, and any packaged products—for nuts and cross-contamination** (such as *"may contain traces of tree nuts or peanuts"* or *"processed in a facility that handles nuts"*). Keep the Alpro almond milk tightly sealed, avoid shared utensils, and thoroughly wash all knives, cutting boards, and pans before cooking for Sam.
