@@ -6,18 +6,14 @@ The AI provided a generic professional email template with placeholders for the 
 - Improved prompt:
 I am a project manager at Lumio, a 40-person company
 that makes lamps and light fittings.
-
 My manager is Marek. I am currently responsible for
 launching the AUBE range of lamps for our client,
 Bazar Betelgeuse, a chain of 35 shops.
-
 The launch is planned in 6 weeks, but several things
 are not going according to plan.
-
 Write a professional and polite email to Marek asking
 for an urgent meeting to discuss the current project
 challenges, review priorities, and agree on the next steps.
-
 Keep the email concise and do not invent specific
 problems or project details.
 - Result:
@@ -42,19 +38,12 @@ The meal should:
 - Use simple, affordable ingredients.
 - Include clear ingredients and step-by-step instructions.
 
-My friend Sam will visit us in three days. She is
-allergic to nuts, so suggest a meal that can be
-adapted safely for her visit without using nuts.
-
 Present the answer with a dish name, ingredients,
 preparation time, and cooking instructions.
 - Result:
-The AI suggested a cheesy chicken and vegetable pasta skillet that takes 25 minutes to prepare and cook. It included ingredients, cooking instructions, and a nut-allergy warning with advice to check product labels.
+The AI suggested a Crispy Chicken & Mild Veggie Rice Bowl that takes 25 minutes to prepare and cook. It provided a list of ingredients and step-by-step instructions, with mild flavors suitable for both adults and children.
 - What made the difference:
-The improved prompt provided information about the family,
-the number of people, the preparation time, and Sam's nut allergy.
-These details helped the AI generate a more specific and
-relevant dinner suggestion instead of a generic recipe.
+The improved prompt included the family size, children's ages, preparation time, and budget-friendly ingredient preferences, helping the AI suggest a more specific and suitable meal.
 
 MESSAGE 3
 - Tool used: Gemini
